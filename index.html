@@ -20,15 +20,9 @@
     <meta name="author" content="Shilong Zhang">
     <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#0b1220">
-
-  <!-- Brush-style Chinese name font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Liu+Jian+Mao+Cao&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20260118-6">
-  <link rel="stylesheet" type="text/css" href="css/style.css?v=20260118-10">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161718" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="css/style.css?v=20261220-14">
     <!-- <link rel="icon" type="image/png" href="images/JHU_icon.jpg"> -->
 </head>
 
@@ -46,8 +40,12 @@
             <a href="https://github.com/open-mmlab/mmcv" data-ghrepo="open-mmlab/mmcv">MMCV</a>.
           </p>
           <p>
-            During his Ph.D., he has collaborated broadly with industry teams, including Alibaba Wan, ByteDance
-            Monetization and Seed, Adobe Research, and Meta.
+            His research focuses on multimodal understanding and generation.
+            He aims to build models with superhuman multimodal capabilities.
+            During his Ph.D., he has collaborated broadly with industry teams, including
+            <span class="org org--alibaba">Alibaba</span> Wan, <span class="org org--bytedance">ByteDance</span>
+            Monetization and Seed (Seedream), <span class="org org--adobe">Adobe</span> Research, and
+            <span class="org org--meta">Meta</span> Superintelligence Labs.
           </p>
           <p>
             He completed his Bachelor's degree from the <a href="https://www.ustc.edu.cn">University of Science and
@@ -66,13 +64,13 @@
       </div>
 
       <div class="hero__photo">
-        <a href="images/ShilongZhang.jpg">
-          <img alt="profile photo" src="images/ShilongZhang.jpg" loading="lazy" decoding="async">
+        <a href="images/shilong-profile.jpg">
+          <img alt="profile photo" src="images/shilong-profile.webp" width="720" height="720" decoding="async">
         </a>
       </div>
     </header>
 
-    <section class="section" id="research">
+    <section class="section" id="research" hidden>
       <div class="section__header">
         <h2 class="section__title">Research</h2>
       </div>
@@ -168,6 +166,9 @@
         <h2 class="section__title">Recent News</h2>
       </div>
       <ul class="news">
+        <li><b>[2026/12/17]</b> We introduce <a href="https://arxiv.org/abs/2612.27231">NoLA-VAE</a>, a family of
+          VAEs for images, video, and audio. On image and video benchmarks, it outperforms all community VAEs
+          we tested in both reconstruction quality and diffusability.</li>
         <li><b>[2025/12/19]</b> <a href="https://arxiv.org/abs/2512.17909">PS-VAE</a>: 96-channel generative latent
           toward a unified encoder for understanding + generation/editing (<a
             href="https://jshilong.github.io/PS-VAE-PAGE/">Project Page</a>).</li>
@@ -192,19 +193,44 @@
       <div class="section__header">
         <h2 class="section__title">Selected Publications</h2>
         <div class="section__note">
-          First-/co-first-author and thesis-line work. Full list: <a
+          First- and co-first-author papers. Full list: <a
             href="https://scholar.google.com/citations?hl=zh-CN&user=s1NMu_UAAAAJ">Google Scholar</a>.
         </div>
       </div>
 
       <div class="pubList">
+        <article class="pub" id="nola-vae">
+          <a class="pub__thumb" href="https://arxiv.org/abs/2612.27231">
+            <img src="images/nola-vae.gif" alt="NoLA-VAE reconstruction and generation results for images and video"
+              style="object-fit: contain; background: white" loading="lazy" decoding="async">
+          </a>
+          <div class="pub__body">
+            <h3 class="pub__title">
+              <a href="https://arxiv.org/abs/2612.27231">[1] Noisy Latent Semantics Matter: Pushing the
+                Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</a>
+            </h3>
+            <div class="pub__authors"><span class="author-me">Shilong Zhang</span>, Shoufa Chen, Yatai Ji, Hui Ding,
+              Wei Peng, Fanny Yang, Lu Guo, Mindi Yuan, Wei Liu, Ping Luo</div>
+            <div class="pub__meta"><em>arXiv 2026</em></div>
+            <p class="pub__desc">
+              We train a semantic denoiser to predict features from noisy VAE latents. <b>NoLA-VAE</b> improves
+              image and video generation while preserving reconstruction quality. The method also extends to speech.
+            </p>
+            <div class="pub__links">
+              <a class="chip" href="https://arxiv.org/abs/2612.27231">Paper</a>
+              <a class="chip" href="https://arxiv.org/pdf/2612.27231">PDF</a>
+              <a class="chip" href="https://arxiv.org/html/2612.27231v1">HTML</a>
+            </div>
+          </div>
+        </article>
+
         <article class="pub">
           <a class="pub__thumb" href="https://jshilong.github.io/PS-VAE-PAGE/">
             <img src="images/ps-vae.png" alt="PS-VAE thumbnail" loading="lazy" decoding="async">
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2512.17909">[1] Both Semantics and Reconstruction Matter: Making
+              <a href="https://arxiv.org/abs/2512.17909">[2] Both Semantics and Reconstruction Matter: Making
                 Representation Encoders Ready for Text-to-Image Generation and Editing</a>
             </h3>
             <div class="pub__authors"><span class="author-me">Shilong Zhang</span>, He Zhang, Zhifei Zhang, Chongjian Ge, Shuchen Xue, Shaoteng
@@ -229,7 +255,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2502.05179">[2] FlashVideo: Flowing Fidelity to Detail for Efficient
+              <a href="https://arxiv.org/abs/2502.05179">[3] FlashVideo: Flowing Fidelity to Detail for Efficient
                 High-Resolution Video Generation</a>
             </h3>
             <div class="pub__authors"><span class="author-me">Shilong Zhang*</span>, Wenbo Li*, Shoufa Chen, Chongjian Ge, Peize Sun, Yida Zhang,
@@ -254,7 +280,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2403.17008">[3] FlashFace: Human Image Personalization with High-fidelity
+              <a href="https://arxiv.org/abs/2403.17008">[4] FlashFace: Human Image Personalization with High-fidelity
                 Identity Preservation</a>
             </h3>
             <div class="pub__authors"><span class="author-me">Shilong Zhang</span>, Lianghua Huang, Xi Chen, Yifei Zhang, Zhi-Fan Wu, Yutong
@@ -276,7 +302,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2307.03601">[4] GPT4RoI: Instruction Tuning Large Language Model on
+              <a href="https://arxiv.org/abs/2307.03601">[5] GPT4RoI: Instruction Tuning Large Language Model on
                 Region-of-Interest</a>
             </h3>
             <div class="pub__authors"><span class="author-me">Shilong Zhang*</span>, Peize Sun*, Shoufa Chen*, Min Xiao, Wenqi Shao, Wenwei
@@ -297,7 +323,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2305.04790">[5] MultiModal-GPT: A Vision and Language Model for Dialogue
+              <a href="https://arxiv.org/abs/2305.04790">[6] MultiModal-GPT: A Vision and Language Model for Dialogue
                 with Humans</a>
             </h3>
             <div class="pub__authors">Tao Gong*, Chengqi Lyu*, <span class="author-me">Shilong Zhang*</span>, Yudong Wang*, Miao Zheng*, Qian
@@ -318,7 +344,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2303.12776">[6] Dense Distinct Query for End-to-End Object Detection</a>
+              <a href="https://arxiv.org/abs/2303.12776">[7] Dense Distinct Query for End-to-End Object Detection</a>
             </h3>
             <div class="pub__authors"><span class="author-me">Shilong Zhang*</span>, Xinjiang Wang*, Jiaqi Wang, Jiangmiao Pang, Chengqi Lyu,
               Wenwei Zhang, Ping Luo, Kai Chen</div>
@@ -338,7 +364,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2205.05920">[7] Group R-CNN for Point-based Weakly Semi-supervised Object
+              <a href="https://arxiv.org/abs/2205.05920">[8] Group R-CNN for Point-based Weakly Semi-supervised Object
                 Detection</a>
             </h3>
             <div class="pub__authors"><span class="author-me">Shilong Zhang*</span>, Zhuoran Yu*, Liyang Liu*, Xinjiang Wang, Aojun Zhou, Kai
@@ -361,10 +387,10 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2108.00708">[8] Group Fisher Pruning for Practical Network Compression</a>
+              <a href="https://arxiv.org/abs/2108.00708">[9] Group Fisher Pruning for Practical Network Compression</a>
             </h3>
-            <div class="pub__authors">Liyang Liu, <span class="author-me">Shilong Zhang</span>, Zhanghui Kuang, Aojun Zhou, Jing-Hao Xue, Xinjiang Wang, Yimin Chen, Wenming Yang, Qingmin Liao, Wayne Zhang</div>
-            <div class="pub__meta"><em>ICML 2021</em></div>
+            <div class="pub__authors">Liyang Liu*, <span class="author-me">Shilong Zhang*</span>, Zhanghui Kuang, Aojun Zhou, Jing-Hao Xue, Xinjiang Wang, Yimin Chen, Wenming Yang, Qingmin Liao, Wayne Zhang</div>
+            <div class="pub__meta"><em>ICML 2021 (* Equal contribution)</em></div>
             <p class="pub__desc">We present a general channel pruning framework for complicated structures.</p>
             <div class="pub__links">
               <a class="chip" href="https://arxiv.org/abs/2108.00708">Paper</a>
@@ -379,7 +405,7 @@
           </a>
           <div class="pub__body">
             <h3 class="pub__title">
-              <a href="https://arxiv.org/abs/2005.03101">[9] Scale-equalizing Pyramid Convolution for Object
+              <a href="https://arxiv.org/abs/2005.03101">[10] Scale-equalizing Pyramid Convolution for Object
                 Detection</a>
             </h3>
             <div class="pub__authors">Xinjiang Wang*, <span class="author-me">Shilong Zhang*</span>, Zhuoran Yu, Litong Feng, Wayne Zhang</div>
@@ -510,13 +536,15 @@
           <div class="collab__year">2023</div>
           <div class="collab__body">
             <h3 class="collab__title">
-              <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Consistent-Teacher_Towards_Reducing_Inconsistent_Pseudo-Targets_in_Semi-Supervised_Object_Detection_CVPR_2023_paper.html">Consistent-Teacher:
+              <a href="https://arxiv.org/abs/2209.01589">Consistent-Teacher:
                 Towards Reducing Inconsistent Pseudo-Targets in Semi-Supervised Object Detection</a>
             </h3>
             <p class="collab__desc">
               CVPR Highlight work on stabilizing pseudo supervision in semi-supervised object detection.
             </p>
             <div class="collab__links">
+              <a class="chip" href="https://arxiv.org/abs/2209.01589">Paper</a>
+              <a class="chip" href="https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Consistent-Teacher_Towards_Reducing_Inconsistent_Pseudo-Targets_in_Semi-Supervised_Object_Detection_CVPR_2023_paper.html">CVF</a>
               <a class="chip" href="https://github.com/Adamdad/ConsistentTeacher">Code</a>
             </div>
           </div>
@@ -524,28 +552,10 @@
       </div>
     </section>
 
-    <footer class="footer">
-      <div class="clustrmapsWrap" id="clustrmapsWrap">
-        <div class="footer__left" id="clustrmapsMount" aria-hidden="true">
-          <script type="text/javascript" id="clustrmaps"
-            src="https://cdn.clustrmaps.com/map_v2.js?d=YhKG6U66qGxhpkw9wNq2inR7zEgWsQgm_B10AAnjACw&cl=ffffff&w=a"></script>
-        </div>
-        <div class="clustrmapsOverlay" id="clustrmapsOverlay" aria-hidden="true">
-          <div class="clustrmapsOverlay__title">Pageviews</div>
-          <div class="clustrmapsOverlay__grid">
-            <div class="clustrmapsOverlay__metric" id="pageviews30dMetric">
-              <div class="clustrmapsOverlay__kicker">Last 30 days</div>
-              <div class="clustrmapsOverlay__value" id="pageviews30d">—</div>
-              <div class="clustrmapsOverlay__sub" id="pageviews30dRange">—</div>
-            </div>
-            <div class="clustrmapsOverlay__metric">
-              <div class="clustrmapsOverlay__kicker">Total</div>
-              <div class="clustrmapsOverlay__value" id="pageviewsTotal">—</div>
-              <div class="clustrmapsOverlay__sub" id="pageviewsTotalSub">Since Mar 10th 2020</div>
-            </div>
-          </div>
-        </div>
-      </div>
+    <footer class="footer" aria-label="Pageviews">
+      <span title="Includes 28,416 views recorded from Mar 10, 2020 through Jan 18, 2026. The gap before counting resumed is excluded."><strong id="pageviewsTotal">28,416</strong> pageviews</span>
+      <span id="pageviewsRecent" hidden></span>
+      <span id="pageviewsAsOf">as of Jan 18, 2026</span>
     </footer>
   </main>
 
@@ -615,7 +625,7 @@
           a.title = `${repo} stars: ${v}`;
         }).catch(() => {
           a.classList.remove('ghstars');
-          a.textContent = base; // fallback
+          a.querySelector('.ghstars__badge')?.remove();
         });
       });
     })();
@@ -684,7 +694,7 @@
         const codeLink = paper.querySelector('.pub__links a.chip[href*="github.com/"], .collab__links a.chip[href*="github.com/"]');
         const paperKey = getPaperKey(paper);
         if (!codeLink || !paperKey) return;
-        const fallbackCites = Number(paper.getAttribute('data-citations'));
+        const fallbackCites = Number(paper.dataset.citations);
         const hasFallbackCites = Number.isFinite(fallbackCites) && fallbackCites >= 0;
 
         // Add placeholder right after stars badge (or at end of link).
@@ -694,122 +704,29 @@
           holder.innerHTML = ` · <span class="ghcite__label">Cite</span> <span class="ghcite__count">${hasFallbackCites ? formatCount(fallbackCites) : '—'}</span>`;
           codeLink.appendChild(holder);
         }
-        if (hasFallbackCites && !codeLink.title.includes('citations:')) {
-          const prev = codeLink.title ? `${codeLink.title} | ` : '';
-          codeLink.title = `${prev}citations: ${fallbackCites}`;
-        }
+        const badge = codeLink.querySelector('.ghcite__badge');
+        if (hasFallbackCites) badge.title = `citations: ${fallbackCites}`;
 
         getCites(paperKey).then((v) => {
           if (typeof v !== 'number') return;
-          const c = codeLink.querySelector('.ghcite__count');
-          if (c) c.textContent = formatCount(v);
-          const prev = codeLink.title ? `${codeLink.title} | ` : '';
-          codeLink.title = `${prev}citations: ${v}`;
+          badge.querySelector('.ghcite__count').textContent = formatCount(v);
+          badge.title = `citations: ${v}`;
         }).catch(() => {
-          if (hasFallbackCites) return;
-          const b = codeLink.querySelector('.ghcite__badge');
-          if (b) b.remove();
+          // Keep the original fallback or the dash when the count is unavailable.
         });
       });
     })();
   </script>
 
-  <script>
-    // Total Pageviews display (served from our own JSON, kept up-to-date by a GitHub Action).
-    (function () {
-      const mount = document.getElementById('clustrmapsMount');
-      const overlay = document.getElementById('clustrmapsOverlay');
-      const out = document.getElementById('pageviewsTotal');
-      const out30d = document.getElementById('pageviews30d');
-      const out30dRange = document.getElementById('pageviews30dRange');
-      const metric30d = document.getElementById('pageviews30dMetric');
-      const totalSub = document.getElementById('pageviewsTotalSub');
-      if (!mount || !overlay || !out) return;
-
-      function parse30dFromWidget() {
-        // Most stable: widget uses these nodes for last-30-days header.
-        // (Confirmed in ClustrMaps widget_call_home.js source.)
-        const vEl = mount.querySelector('.clustrmaps-visitors');
-        const dEl = mount.querySelector('.clustrmaps-date');
-        const vText = (vEl?.textContent || '').replace(/\s+/g, ' ').trim();
-        const dText = (dEl?.textContent || '').replace(/\s+/g, ' ').trim();
-
-        const m = vText.match(/(\d[\d,]*)\s*Pageviews/i);
-        const has30d = Boolean(m?.[1]);
-        if (out30d && has30d) out30d.textContent = m[1];
-        if (out30dRange && dText) out30dRange.textContent = dText;
-        return has30d;
+  <script type="module">
+    if (location.protocol === 'https:' || location.protocol === 'http:') {
+      const { showPageviews } = await import('./js/pageviews.mjs');
+      if (document.prerendering) {
+        document.addEventListener('prerenderingchange', showPageviews, { once: true });
+      } else {
+        showPageviews();
       }
-
-      function hideMonthlyHeader() {
-        // Always hide the widget's own last-30-days header to avoid overlap.
-        mount.querySelectorAll('.clustrmaps-visitors, .clustrmaps-date').forEach((el) => {
-          el.style.display = 'none';
-        });
-      }
-
-      function formatUpdatedAt(value) {
-        if (!value) return '';
-        const date = new Date(value);
-        if (Number.isNaN(date.getTime())) return '';
-        return date.toLocaleDateString('en-US', {
-          year: 'numeric',
-          month: 'short',
-          day: 'numeric',
-          timeZone: 'UTC'
-        });
-      }
-
-      function markWidgetUnavailable() {
-        const hasWidgetMap = Boolean(mount.querySelector('#clustrmaps-widget-v2, .clustrmaps-map-container'));
-        const has30d = parse30dFromWidget();
-        if (!has30d) {
-          if (out30d) out30d.textContent = '—';
-          if (out30dRange) out30dRange.textContent = 'temporarily unavailable';
-        }
-        if (!hasWidgetMap) {
-          document.getElementById('clustrmapsWrap')?.classList.add('is-static');
-        }
-      }
-
-      async function loadTotal() {
-        const res = await fetch('data/pageviews.json', { cache: 'no-store' });
-        if (!res.ok) throw new Error('pageviews.json missing');
-        const data = await res.json();
-        const v = data && typeof data.totalPageviews === 'number' ? data.totalPageviews : null;
-        if (typeof v !== 'number') throw new Error('bad value');
-        out.textContent = v.toLocaleString('en-US');
-        const updated = formatUpdatedAt(data.updatedAt);
-        if (totalSub) {
-          totalSub.textContent = updated
-            ? `Since Mar 10th 2020 · updated ${updated}`
-            : 'Since Mar 10th 2020';
-        }
-        overlay.style.display = 'block';
-
-        // Make overlay styling active + keep header hidden even if ClustrMaps updates later.
-        document.documentElement.classList.add('pageviews-overlay-on');
-        if (metric30d) metric30d.hidden = false;
-        parse30dFromWidget();
-        hideMonthlyHeader();
-
-        const obs = new MutationObserver(() => {
-          parse30dFromWidget();
-          hideMonthlyHeader();
-        });
-        obs.observe(mount, { childList: true, subtree: true, characterData: true });
-        setTimeout(markWidgetUnavailable, 3500);
-        setTimeout(() => obs.disconnect(), 15000);
-      }
-
-      // Default hidden until we have a real number.
-      overlay.style.display = 'none';
-      loadTotal().catch(() => {
-        // If JSON isn't available yet, keep default widget header.
-        document.documentElement.classList.remove('pageviews-overlay-on');
-        overlay.style.display = 'none';
-      });
-    })();
+    }
   </script>
 
     <script xml:space="preserve" language="JavaScript">
