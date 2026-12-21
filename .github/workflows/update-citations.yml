@@ -1,0 +1,36 @@
+name: Update citations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency: citation-snapshot
+
+jobs:
+  refresh:
+    if: github.repository == 'jshilong/jshilong.github.io' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Fetch citation counts in one batch
+        env:
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: node scripts/update-citations.mjs
+      - name: Save changed counts
+        run: |
+          if git diff --quiet -- data/citations.json; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/citations.json
+          git commit -m "chore: refresh Semantic Scholar citation counts"
+          git push
