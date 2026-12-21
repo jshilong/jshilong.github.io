@@ -600,7 +600,7 @@
     </section>
 
     <footer class="footer" aria-label="Pageviews">
-      <span title="Includes 28,416 views recorded from Mar 10, 2020 through Jan 18, 2026. The gap before counting resumed is excluded."><strong id="pageviewsTotal">28,416</strong> pageviews</span>
+      <span title="Includes 28,416 views recorded from Mar 10, 2020 through Jan 18, 2026. The gap before counting resumed is excluded."><strong id="pageviewsTotal">28,416</strong> <a href="privacy.html" title="Pageviews and privacy">pageviews</a></span>
       <span id="pageviewsRecent" hidden></span>
       <span id="pageviewsAsOf">as of Jan 18, 2026</span>
     </footer>
@@ -721,6 +721,10 @@
     <script xml:space="preserve" language="JavaScript">
         hideallbibs();
     </script>
+  <script type="module">
+    import { trackVisit } from './js/visitor.mjs';
+    trackVisit('https://shilong-visits-3e43c12e85.shilong-visits.workers.dev/collect');
+  </script>
 </body>
 
 </html>
